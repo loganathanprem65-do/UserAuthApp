@@ -1,0 +1,45 @@
+﻿@model UserAuthApp.Models.User
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container mt-5">
+    <div class="text-center mb-4">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="100" class="mb-3 rounded-circle shadow" />
+        <h2>Hello, @Model.Username 👋</h2>
+        <p class="text-muted">Welcome to your personal dashboard</p>
+        <a href="/Dashboard/Logout" class="btn btn-danger">Logout</a>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">Your Details</div>
+        <div class="card-body">
+            <p><strong>ID:</strong> @Model.Id</p>
+            <p><strong>Username:</strong> @Model.Username</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header bg-success text-white">
+            <h5>.NET Developer Career Insights</h5>
+        </div>
+        <div class="card-body">
+            <p>
+                As a <strong>.NET Developer</strong>, you design and build modern web applications using Microsoft’s .NET ecosystem.
+                Mastering C#, ASP.NET Core, and Entity Framework can open doors to roles in high-growth companies.
+            </p>
+            <ul>
+                <li>💼 In-demand in fintech, healthcare, and enterprise apps</li>
+                <li>🔧 Build scalable, secure, and fast APIs</li>
+                <li>🧠 Enhance your skills with async programming, SignalR, and Blazor</li>
+            </ul>
+            <p>
+                <a href="https://learn.microsoft.com/en-us/dotnet/" target="_blank">Learn more at Microsoft Learn ↗</a>
+            </p>
+        </div>
+    </div>
+</div>
